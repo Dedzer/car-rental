@@ -1,0 +1,10 @@
+.gradle
+build
+bin
+out
+Dockerfile
+docker-compose.yml
+.idea
+.vscode
+*.iml
+*.log

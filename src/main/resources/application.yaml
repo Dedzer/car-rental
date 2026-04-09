@@ -1,0 +1,27 @@
+spring:
+  application:
+    name: car-rental
+  datasource:
+    url: jdbc:postgresql://localhost:5432/carrental
+    username: user
+    password: password
+    driver-class-name: org.postgresql.Driver
+  jpa:
+    defer-datasource-initialization: true
+    hibernate:
+      ddl-auto: create-drop
+  sql:
+    init:
+      mode: always
+springdoc:
+  swagger-ui:
+    path: /swagger-ui.html
+  api-docs:
+    path: /api-docs
+server:
+  error:
+    include-message: always
+car:
+  rental:
+    reservation:
+      hold-time-minutes: 15
